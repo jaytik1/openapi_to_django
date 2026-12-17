@@ -20,18 +20,18 @@ Use `pipx install openapi_to_django` to install OpenAPI to Django from PyPI. Ins
 
 ### Building from Source
 
-The package can also be built from source. This requires Poetry to be installed, use `pipx install poetry` or see instructions [here](https://python-poetry.org/docs/#installation).
+The package can also be built from source. This requires `uv` to be installed (see instructions [here](https://docs.astral.sh/uv/)).
 
 ```shell
 # clone the repository
 git clone git@github.com:jaytik1/openapi_to_django.git
 cd openapi_to_django/
 
-# use Poetry to install dependencies
-poetry install
+# use uv to install dependencies
+uv sync
 
 # build the package (output in the dist/ folder)
-poetry build
+uv build
 ```
 
 ## Using the Tool
