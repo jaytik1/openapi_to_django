@@ -27,6 +27,12 @@ dependencies = [
     "pytest (>=8.3.5,<9.0.0)",
 ]
 
+[dependency-groups]
+dev = [
+    "mypy>=1.15.0",
+    "ruff>=0.11.0",
+]
+
 [project.urls]
 repository = "https://github.com/jaytik1/openapi_to_django"
 
@@ -34,20 +40,8 @@ repository = "https://github.com/jaytik1/openapi_to_django"
 openapi_to_django = "openapi_to_django.command_line:main"
 
 [build-system]
-requires = [ "poetry-core>=2.0.0,<3.0.0" ]
-build-backend = "poetry.core.masonry.api"
-
-[tool.poetry]
-packages = [{ include = "openapi_to_django", from = "src" }]
-
-[tool.poetry.group.dev.dependencies]
-mypy = "^1.15.0"
-ruff = "^0.11.0"
-
-[[tool.poetry.source]]
-name = "testpypi"
-url = "https://test.pypi.org/legacy/"
-priority = "explicit"
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
 
 [tool.mypy]
 python_version = "3.11"
